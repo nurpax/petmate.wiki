@@ -2,6 +2,8 @@
 
 This document contains design ideas on how to add a consistent keyboard shortcut scheme for Petmate.
 
+List of bugs tagged with the "keyboard" label: https://github.com/nurpax/petmate/labels/keyboard
+
 # Current keyboard shortcuts
 
 - ESC - reset brush selection (e.g., clear current brush, switch to brush select mode)
